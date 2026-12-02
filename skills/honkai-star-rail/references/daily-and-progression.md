@@ -1,0 +1,35 @@
+# Daily tasks and progression
+
+## Daily sweep
+
+Open the current daily-training panel and read activity, claimed reward tiers, available tasks, and the reset countdown. An account may already have some tiers claimed. Complete enough authorized work to reach the remaining thresholds, then claim the actual available rewards.
+
+Check assignments, earned free battle-pass rewards, login rewards, returner tasks, and event reward pages along the route. A future login tier marked as awaiting check-in is not currently claimable. A paid reward track is not a free red dot.
+
+For a stamina task, choose a stage that supplies the current development target. If support characters are allowed, verify which owned teammate is being replaced and that the support mark is present before starting. Trial and support characters do not enter the permanent roster.
+
+Read the selected number of attempts and displayed stamina cost after moving a slider. Slider clicks can round to a different count than intended. Check refill settings before entry. Preserve fuel and reserved stamina unless the user specifically authorized those resources.
+
+After the clear, distinguish the settlement, stage setup, and world screens. A close or Exit button does not necessarily leave all nested menus.
+
+## Bonus-drop pools
+
+Read the current pool, remaining count, difficulty, and expiry. Some bonus-drop quotas apply to a whole event rather than each day. Progression can change the pool or cap, so a previous screenshot is not a current guarantee.
+
+Stamina-free first-clear rewards and stamina-cost loot claims are separate decisions. Completing a universe run does not require claiming every immersion device.
+
+## Quests and Equilibrium
+
+The currently tracked task may be an early-access event rather than the main story. Select the actual Trailblaze Mission in the quest menu and inspect its unlock requirements and next objective.
+
+When a level threshold blocks progress, check for an available Equilibrium trial and banked experience before farming more experience blindly. Clearing the trial can unlock a higher level cap and release banked progression. Confirm the actual result and new cap; it does not automatically complete the story chapter.
+
+For a navigation target, use the mission's Navigate or Go action and inspect the resulting map. A nearby teleport can save time, but it is not automatic walking. After teleporting, use visible obstacles, openings, and the target distance instead of repeatedly pushing into a railing.
+
+A chapter checkpoint should identify the last completed node, actually received rewards, and the next objective. A defeated boss, departure interaction, arrival conversation, or follow-up message may each be a separate required step. A reconnect can roll an uncommitted conversation back.
+
+## Manual combat when auto is unavailable
+
+Read the enemy and challenge rules, then choose damage, sustain, and support actions accordingly. A selected skill may need a second tap to execute, and a support skill may need a target first. A filled Ultimate is different from an empty energy marker. Transformation or enhanced-attack sequences may require several actions across animations; do not assume one tap executes the whole sequence.
+
+Do not publish the current player's roster or progress as part of these general instructions. Team roles and trial-character mechanics are sufficient for a public example.
