@@ -8,6 +8,10 @@ Use an event's own Continue or Keep Playing route when a map area with a similar
 
 For score thresholds, identify the binding constraint before replaying: a recipe bottleneck, an upgrade cost, a missing trait, an unsuitable team, or a required second wave. Do not keep replaying the same near-miss score without a new approach. An optional stretch objective may not be needed to obtain the available main reward.
 
+For enhanced-relic events, distinguish claimable access-card missions from the notification that owned cards can be spent. Inspect the eligible target, actual gear, main stats, and final equipped result. A sufficient build is a reasonable stopping point; compare marginal rerolls with improving a poorly equipped eligible teammate. After a useful universe run, check linked cumulative-clear missions once for newly earned cards.
+
+If an action is unavailable in the current phase, recheck the phase and prerequisites. A genuinely different route or state can justify a fresh attempt. The same error after reconnecting is a reason to leave a checkpoint rather than loop the unchanged action.
+
 ## Trial-team combat challenges
 
 Read mechanics instead of assuming raw damage wins. Examples observed in challenge modes include:

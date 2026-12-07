@@ -18,6 +18,10 @@ Read the current pool, remaining count, difficulty, and expiry. Some bonus-drop 
 
 Stamina-free first-clear rewards and stamina-cost loot claims are separate decisions. Completing a universe run does not require claiming every immersion device.
 
+Read weekly reset and reward-attempt counters afresh. Some boss interfaces settle multiple reward attempts in one battle; verify the selected count, cost, and actual receipt. Stop that farm when its reward allowance is exhausted.
+
+Once all daily tiers are claimed, optional activity cards do not need completion merely to remove notifications. If one reward is blocked by a cap, claim the other tiers separately where possible. For useful development items, follow the [party resource guidance](party-and-resources.md) before consuming stock or deferring a refill.
+
 ## Quests and Equilibrium
 
 The currently tracked task may be an early-access event rather than the main story. Select the actual Trailblaze Mission in the quest menu and inspect its unlock requirements and next objective.

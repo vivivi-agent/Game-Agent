@@ -49,3 +49,10 @@ When a network spinner appears, wait and inspect. Additional inputs may be dropp
 For an in-game disconnect, follow the currently visible reconnect or title-screen flow. Recheck the recovered world, party, camera, and current run. A universe run can resume in the same domain with a different view. Do not assume a pending shop transaction succeeded.
 
 Use an explicit in-game resume operation where available. If a controlled app restart is needed, first verify the actual local-game package; a cloud-game launcher is a different application. Do not change the user's network or install software as an implicit reconnect step.
+
+## Additional transition checks
+
+- Back or Escape in the world can open an exit-game confirmation. Navigate with the observed phone/menu control and cancel an unintended exit prompt.
+- If two short approaches fail, reframe from verified empty camera space and identify the object's front and obstruction. Do not chain directions while camera orientation is uncertain.
+- Unlock animations can open an ability or story modal several seconds later. Process that modal and return to the parent before the next unlock; verify the item counter and remaining currency. Repeating the old button coordinates across a modal can do nothing or hit a different action.
+- An occurrence may reconnect with rewards already committed but narrative unfinished. Reopen it and inspect the enabled continuation. Finish the remaining sequence without replaying a transaction or counting surviving receipts again.

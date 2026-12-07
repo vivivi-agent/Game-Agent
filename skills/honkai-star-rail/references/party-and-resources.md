@@ -25,3 +25,13 @@ For traces, prioritize the abilities used by the current strategy. Read the actu
 Universal development materials, local activity currency, premium currency, stamina, and scarce choice items are separate budgets. Preserve the user's resource restrictions. Ordinary upgrade authorization does not authorize an unrelated purchase.
 
 Verify final character details after both character and light-cone upgrades. Intermediate stats from the character-only ascension are not the final stats of the completed build.
+
+## Relics and capped extraction items
+
+Inspect all six slots, main stats, enhancement levels, and set thresholds. Match the battle role and actual scaling: an elemental-damage sphere may contribute little to an HP-scaling healer. Fix empty, unsuitable, or unenhanced slots before chasing marginal substats. Useful main stats can outweigh an incomplete set.
+
+Deep Immersifiers fund Quick Planar Ornament Extraction in supported versions, yielding equipment for the Planar Sphere and Link Rope slots. Their inventory is separate from ordinary Immersifiers, natural power, fuel, and reserved power. Read the live stage, extraction difficulty, count, and cost; the highest currently unlocked difficulty may still produce interim gear. Record actual EXP and drops from the receipt.
+
+When normal development is authorized and an earned refill is blocked by the cap, use a small useful amount, verify the reduced stock, then claim the refill and reconcile the closing count. Do not empty the whole stock automatically, especially near a progression unlock that improves loot quality.
+
+Compare individual drops, including HP, energy regeneration, speed, healing, damage, and required activation thresholds. Enhance useful interim pieces to an appropriate stopping level with dedicated EXP items by default. **Five-star relics, Planar Ornaments, and Light Cones must never be enhancement fodder without explicit user permission covering them.** Inspect the actual auto-fill list before confirming; a general upgrade request does not authorize consuming valuable equipment. Preserve replaced gear unless salvage was authorized, then verify the final equipped stats.

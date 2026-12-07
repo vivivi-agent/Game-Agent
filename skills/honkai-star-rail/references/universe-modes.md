@@ -22,11 +22,15 @@ Read the chosen mode's rules before entry: final difficulty, corruption, tempora
 
 Shared blessing requirements can activate several equations at once. Track the currently needed counts for each path and recheck activation. A displayed next-level equation or mask reward is still a preview.
 
+Starting equations and boss rewards can change with the weekly theme. Do not carry a previous cycle's fixed path counts into the next one. An already expanded equation is valuable when its effect serves the current team.
+
 Weighted Curios can make one damage type count as another or let a sustain character support a different path. Read both the qualifying condition and actual equipped slots. A filter match is not proof that an item was equipped. Temporary mapping and Weighted Curios do not permanently upgrade the character.
 
 Shops use local Cosmic Fragments. Different NPCs can sell blessings, equations, or curios. Inspect prices, caps, refunds, delayed payouts, and destructive thresholds before buying. A free item marked zero is a specific item, not permission to choose every item free. Similarly named curios can have different effects.
 
 For multi-select purchases, verify the actual selected cards and final total before confirming. After a reconnect, a shop list may reorder; never replay the old coordinates without checking it.
+
+For obtain-one/discard-one curio effects, an immediate-payout item can be a useful disposable pickup. Preserve the core effect where possible. Re-obtaining an identically named curio after a reforge can reset accumulated stacks; inspect the actual counter. Fragment-scaling curios also change the value of spending fragments.
 
 Workbench enhancement may consume free run-specific heat rather than fragments. Read the actual cost and enhanced effect, then prioritize upgrades that serve the current build.
 
@@ -39,3 +43,5 @@ If navigation gets stuck, a visible Leave for Now action may preserve the run. D
 Verify Success and the completed domain count. Distinguish ordinary weekly points, synchronicity, a weekly synchronicity bonus, gallery tiers, and permanent challenge goals. They are different reward systems and must not be counted twice.
 
 Inspect each newly earned claim panel. A progress meter reaching a tier is not evidence of a claim. Save a useful build to an observed empty slot; replacing a named existing save needs an instruction covering that replacement. Do not reuse the player's private save name in a public example.
+
+Gallery and permanent-clear milestones can grant synchronicity that unlocks further level rewards immediately. Claim earned milestones, then revisit the level track once. A gallery may require swiping its horizontal content; decorative arrows are not necessarily buttons. An archive or story page is not itself a reward panel.

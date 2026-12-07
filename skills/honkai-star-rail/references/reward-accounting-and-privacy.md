@@ -24,6 +24,12 @@ Use a compact local record containing the task, current screen, completed and cl
 
 Store account-specific progression privately. The public skill describes decisions and mechanics; it does not need a UID, player name, permanent roster, inventory, exact balance, named save, or personal directory.
 
+## Token accounting when requested
+
+Use actual local per-response usage records where available. Deduplicate by response identifier, sum each response's usage once, and cross-check against cumulative-counter differences. Do not sum cumulative totals. Cached input is included in input; reasoning may already be included in output. Keep these subsets separate without adding them twice.
+
+Define the user's time zone and whether overnight work belongs to calendar dates or the task's start date. Separate this game chat from unrelated chats. Report total tokens, cache share, and noncached input plus output with clear labels. These counters do not by themselves establish subscription charges or quota percentages. Different play durations and objectives also prevent attributing a usage difference solely to the skill.
+
 ## Publishing
 
 Build a public export from an explicit list of source files. Keep runtime state, emulator settings, screenshots, recordings, OCR output, and credentials out of version control. Cropping one corner is not reliable anonymization: identifiers can appear in menus, chats, nameplates, receipts, paths, and metadata.
