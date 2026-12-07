@@ -10,6 +10,8 @@ The [Honkai: Star Rail skill](skills/honkai-star-rail/SKILL.md) covers daily rew
 
 The skill works with a computer-use tool or an authorized Android emulator session. An optional Python helper provides foreground-checked ADB screenshots and input. A geometry solver assists with visible tile-placement puzzles. Neither tool reads hidden game state.
 
+The operating notes also cover capped-resource refills, role-based relic upgrades, weekly-cycle changes, delayed unlock modals, reconnect reconciliation, and optional token accounting. Account-specific continuation state and recognition templates remain private.
+
 ### Use the skill
 
 Read `skills/honkai-star-rail/SKILL.md`, then load only the reference relevant to the current task. In a compatible agent application, copy the `honkai-star-rail` folder into that application's skills directory.
@@ -29,3 +31,5 @@ The privacy check inspects the Git index. Stage only the intended public source 
 Keep screenshots, session notes, reward ledgers, and device configuration under `.private/` or outside the repository. These files are excluded from version control. Public instructions contain no player UID, player name, account inventory, personal balance, raw screenshot, credential, or personal machine path.
 
 The research workflow observes the current interface, performs a small bounded action, and verifies the result. Purchases, gacha, premium currency, refills, rare selectors, and overwriting existing saves require an explicit user instruction covering that action. Account-specific authorization stays in the private session.
+
+**Core resource rules:** neither Star Rail Special Passes nor Star Rail Passes may be used for warps without explicit authorization. Five-star relics, Planar Ornaments, Light Cones, and other valuable gear must not be consumed as enhancement materials without explicit permission, including through auto-fill. Normal party development uses dedicated EXP materials by default.
