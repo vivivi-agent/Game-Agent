@@ -1,4 +1,4 @@
-# Simulated Universe and Divergent Universe
+# Simulated Universe, Divergent Universe, and Currency Wars
 
 ## Choose a run with an available return
 
@@ -37,6 +37,14 @@ Workbench enhancement may consume free run-specific heat rather than fragments. 
 Some high-level domains contain more than one picture event. Process or explicitly decline every required event before expecting the exit to wake. Approach the front of picture panels and doors. A dark grid back does not interact.
 
 If navigation gets stuck, a visible Leave for Now action may preserve the run. Distinguish it from End and Finalize, which can terminate it. A reconnect can restore the run with a rotated camera; confirm the current domain before acting.
+
+## Currency Wars
+
+Check the saved node and weekly meter independently. An existing run can survive a weekly points reset. Confirm the actual resumed mode, squad, bench, equipment, HP, gold, and auto-battle state. If a shop action was interrupted, compare the unit's merge progress, inventory, and remaining gold before retrying.
+
+Read active bonds and slot limits before buying. A special duplicate can increment a separate counter without leaving a bench copy. Dragging an item onto a fully equipped unit may do nothing. Inspect the equipped slots and synthesis preview before sacrificing a component.
+
+Losing a battle, even the final one, can leave enough HP for an overall victory. Check the run settlement and actual weekly points before deciding to replay. Claim weekly, ascension, rank, and bond rewards separately. If the Deep Immersifier reward is blocked, follow the [capped extraction guidance](party-and-resources.md) and return to claim it. Exclude run-local gold from account earnings.
 
 ## Settlement and records
 

@@ -14,11 +14,13 @@ If a blue material is missing, open the supplement-materials review. Check the l
 
 An unopened boss-farm zone does not necessarily prevent an upgrade. A material's Sources panel can expose ordinary boss-material exchange. Inspect the ratio, weekly quota, and source material before committing: a two-for-one exchange consumes more old boss drops than the target count. Select only materials the task authorizes using. A source with four drops cannot fund three outputs at that ratio.
 
+When ordinary exchange feeds a second synthesis step, work backward. Multiply the missing outputs by the visible recipe cost, subtract owned inputs, then apply the exchange ratio only to the shortfall. Check the source inventory, quota, and total credit cost before committing.
+
 After a successful character ascension, inspect its reward panel. Ascension Star Rail Passes are standard passes, not Star Rail Special Passes. Record them separately and do not count the same claimed tier again.
 
 ## Light cones and traces
 
-Upgrade the equipped light cone from its own Enhance page and check its path effect. Do not automatically consume spare light cones as experience, change equipment, or superimpose a copy merely because a quick-level option is available.
+Upgrade the equipped light cone from its own Enhance page and check its path effect. A low-rarity filter can still include light cones. For an Aether-only upgrade, inspect every selected material and disable automatic stacking. Clear a mixed selection and select Aether manually. If the list is obscured, stop before confirming. Do not change equipment or superimpose a copy merely because a quick-level option is available.
 
 For traces, prioritize the abilities used by the current strategy. Read the actual next-level requirement; a character-ascension gate differs from a material shortage. A basic attack, Skill, Ultimate, Talent, and a mode-specific ability can have different useful priorities. Opening a highlighted node does not prove that it is new or upgradeable.
 
@@ -32,6 +34,6 @@ Inspect all six slots, main stats, enhancement levels, and set thresholds. Match
 
 Deep Immersifiers fund Quick Planar Ornament Extraction in supported versions, yielding equipment for the Planar Sphere and Link Rope slots. Their inventory is separate from ordinary Immersifiers, natural power, fuel, and reserved power. Read the live stage, extraction difficulty, count, and cost; the highest currently unlocked difficulty may still produce interim gear. Record actual EXP and drops from the receipt.
 
-When normal development is authorized and an earned refill is blocked by the cap, use a small useful amount, verify the reduced stock, then claim the refill and reconcile the closing count. Do not empty the whole stock automatically, especially near a progression unlock that improves loot quality.
+When an earned refill is blocked by the cap, calculate the space needed with `max(0, held + incoming - capacity)`. If normal development is authorized and the team needs the drops, check the actual cost per extraction and spend only a useful amount. Verify the reduced stock, return to the original reward page, claim the refill, and reconcile the closing count. If the team would gain little, claim the other rewards separately and record the pending refill.
 
 Compare individual drops, including HP, energy regeneration, speed, healing, damage, and required activation thresholds. Enhance useful interim pieces to an appropriate stopping level with dedicated EXP items by default. **Five-star relics, Planar Ornaments, and Light Cones must never be enhancement fodder without explicit user permission covering them.** Inspect the actual auto-fill list before confirming; a general upgrade request does not authorize consuming valuable equipment. Preserve replaced gear unless salvage was authorized, then verify the final equipped stats.

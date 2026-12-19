@@ -23,6 +23,16 @@ python3 skills/honkai-star-rail/scripts/visible_adb.py \
 
 `tap`, `swipe`, `drag`, `wait`, and `back` are supported. The helper validates the entire batch before sending any touch, checks foreground ownership before each input, and saves a fresh screenshot afterward. It does not know whether a tap means Claim or Purchase: read the current screen first. Capture output is deliberately unredacted and must stay private.
 
+## Desktop input and emulator fallback
+
+When the user prefers a desktop controller such as Skydive, start there. Locate the game viewport inside the emulator window. Exclude the toolbar, title bar, and letterboxing. A cropped window may hide a whole column of controls. Map points using the full viewport origin and size, then account for any crop. If the boundaries are unknown, use clearly visible controls only.
+
+Check an observable result after input. Look for a new panel, a claimed tier, a check on the order, or movement relative to a landmark. A cursor over a button proves only that it moved. Let transitions finish and resolve any spinner before retrying.
+
+If a control is clipped or a gesture had no effect, use ADB only when authorized. Verify the same session and foreground game from a fresh full emulator frame. Cancel the pending action if the screen or resources already changed. Otherwise send just the missing gesture in game coordinates, verify the outcome, then return to the preferred controller. Never replay a whole batch to fix one missed input.
+
+If the user switches away, stop both input methods. Android foreground status alone cannot establish that the desktop window is still active.
+
 ## Navigation and movement lessons
 
 - Labels take precedence over remembered coordinates. An Exit button may return to the challenge setup, and a menu's close button may return to the phone rather than the world. Verify the parent screen before using a world shortcut.

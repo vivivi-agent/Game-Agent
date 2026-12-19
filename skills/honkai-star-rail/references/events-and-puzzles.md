@@ -12,6 +12,32 @@ For enhanced-relic events, distinguish claimable access-card missions from the n
 
 If an action is unavailable in the current phase, recheck the phase and prerequisites. A genuinely different route or state can justify a fresh attempt. The same error after reconnecting is a reason to leave a checkpoint rather than loop the unchanged action.
 
+## The Fluffy Movie: Overheated
+
+Read the current order icons, patience bars, target, and available upgrades. In the dessert shop, the order of ingredients matters. Take a plate first until automatic plating is active.
+
+| Order | Ingredient sequence |
+|---|---|
+| Fruit ice | Ice, strawberry, blueberry |
+| Three matching pieces | Three of the pictured ingredient |
+| Fish between two cubes | Cube, fish, cube |
+| Two scoops on a cube | Cube, ice, ice |
+
+Wait for production to finish, then use Prep. The first empty slot fills and other dishes stay put. Drag the finished plate onto the matching icon in the order. Deliver loose sides from their own stations. Check each tick, especially when a customer requests multiple identical dishes.
+
+- **3-3** can be cleared before automatic plating. Keep a common fruit ice ready, leave space for a special order, and finish urgent orders with their sides. Alternate prep and delivery so all three slots do not fill with unwanted dishes. Automatic plating and faster baking can ease later stages.
+- **3-4 through 4-2** introduce larger orders. When Blade takes over production during Feverish Hour, concentrate on delivery and loose sides. Resume manual prep when the effect ends.
+- **4-3** uses a horizontal order for one customer. Deliver the opening fruit ices to separate slots, then read the next row afresh. During an extra opening, a request bubble on the right can be served with a matching plate for a timer benefit.
+- Check comic submissions, store upgrades, operation count, individual limited missions, and the final completion reward separately. A full story meter can coexist with an unclaimed reward or an extra opening. Check linked pass and Relic Recon missions afterward.
+
+In Relic Recon, compare cards held with the cumulative event counter. One claim can cover several missions. Opening a chest spends cards and equipping its contents changes the build. Stop after collecting cards on a rewards-only request.
+
+## Awoo
+
+Drag a recruit from the shop to an empty platform. A tap can open details. Drag a duplicate onto its deployed match to increase EXP and check for a level-up choice. Verify shop gold and unit EXP before retrying a merge after a connection problem.
+
+Check whether the glowing infinity icon already indicates continuous battles. Tutorial wins, placement matches, honor, and permanent reward milestones have separate counters. Return to the event home page to check actual placement progress before continuing.
+
 ## Trial-team combat challenges
 
 Read mechanics instead of assuming raw damage wins. Examples observed in challenge modes include:

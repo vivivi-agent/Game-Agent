@@ -12,6 +12,13 @@ Read the selected number of attempts and displayed stamina cost after moving a s
 
 After the clear, distinguish the settlement, stage setup, and world screens. A close or Exit button does not necessarily leave all nested menus.
 
+## Claims that unlock after play
+
+- Claim completed training cards before planning more farming. The cards can shift left after a claim. Reread the remaining activity gap and combine assignments, enemy defeats, and useful natural stamina spending where available. Continuing assignments may keep running after collection.
+- After gaining Trailblaze Levels, locate Pom-Pom on the Express using the live map and dialogue. Check for a backlog of unclaimed level rewards. Collect eligible tiers and stop at the first locked one. Record older rewards collected today separately from levels gained today.
+- After an event milestone, check the free battle-pass missions, the free reward track, achievements, and any linked event missions once. A completed mission can grant pass levels that require a second claim.
+- A returner dashboard may show cumulative tickets already collected, a survey, or a referral. Record only new receipts. Leave invitations and survey answers to the user unless explicitly requested.
+
 ## Bonus-drop pools
 
 Read the current pool, remaining count, difficulty, and expiry. Some bonus-drop quotas apply to a whole event rather than each day. Progression can change the pool or cap, so a previous screenshot is not a current guarantee.
