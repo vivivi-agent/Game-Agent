@@ -4,6 +4,14 @@
 
 Reusable skills and small tools for studying agents that operate games through their visible interfaces.
 
+## Onmyoji (阴阳师)
+
+The [Onmyoji skill](skills/onmyoji/SKILL.md) provides Chinese-language playbooks for daily rewards, limited events, Soul presets, dungeon mechanics, spirit collection, hero trials, and PvP. It uses the visible game interface and includes checks for resource spending, lineup changes, and reward claims.
+
+Copy the entire `skills/onmyoji` folder to your agent's skills directory. Sign in to the game yourself and provide an authorized interface tool. Keep account details, screenshots, device settings, and progress notes outside the skill. No previous chat or local game profile is required.
+
+Try asking “用 $onmyoji 检查今天的限时活动和日常，先做快到期的，最后核对奖励。”
+
 ## Honkai: Star Rail
 
 The [Honkai: Star Rail skill](skills/honkai-star-rail/SKILL.md) covers daily rewards, quests, party development, Simulated Universe, Divergent Universe, and event puzzles. It distills practical UI lessons into portable instructions rather than a particular player's account history.
