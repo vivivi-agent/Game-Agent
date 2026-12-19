@@ -1,0 +1,4 @@
+interface:
+  display_name: "阴阳师 · 玩法与实战"
+  short_description: "通过可见游戏界面完成日常、活动、配队与挑战，核对奖励并保护私人信息"
+  default_prompt: "用 $onmyoji 检查今天的限时活动和日常，按剩余时间安排顺序，结束后核对已领与未领的奖励。"
